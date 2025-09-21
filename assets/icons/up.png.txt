@@ -1,0 +1,3 @@
+# Placeholder para el icono up.png
+# Reemplazar este archivo con el icono real de subir
+# Debe ser un archivo PNG de aproximadamente 48x48 pixels

@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "ApilaSueños",
+    "slug": "apila-suenos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/apila-icon.png",
+    "scheme": "apilasuenos",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F3E8FF",
+        "foregroundImage": "./assets/images/apilasueno_log_transparent.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_ADMIN",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ],
+      "package": "com.chalbaso.apilasuenos"
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/apila-icon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/apila-splash.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#F3E8FF",
+          "dark": {
+            "backgroundColor": "#1F2937"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "6cc00ef8-e127-4f4e-8614-180c5a21f6de"
+      }
+    }
+  }
+}
